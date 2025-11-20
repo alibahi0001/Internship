@@ -1,0 +1,7 @@
+package com.infosys.inventoryApplication.dao;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface InventoryUserRepository extends JpaRepository<T, ID> {
+
+}

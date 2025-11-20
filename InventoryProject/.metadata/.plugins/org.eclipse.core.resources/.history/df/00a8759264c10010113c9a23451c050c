@@ -1,0 +1,5 @@
+package com.infosys.inventoryApplication.bean;
+
+public class InventoryUser {
+
+}

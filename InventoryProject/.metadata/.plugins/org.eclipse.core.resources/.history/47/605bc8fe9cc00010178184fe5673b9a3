@@ -1,0 +1,2 @@
+spring.application.name=inventoryApplication
+server.port=9191
